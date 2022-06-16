@@ -7,10 +7,10 @@ Background
 
 # Reasons:
 
- ### 1. Dependency on 3rd party tools or Bad choice of tools sets.
-         ### 2. Lack of communication between IT and business stakeholders.
-         ### 3. Reactive behaviour Controls / lack of Proactive Measures
-         ### 4. Lack of Data Management, Data Quality, and Governing Process.
+### 1. Dependency on 3rd party tools or Bad choice of tools sets.
+### 2. Lack of communication between IT and business stakeholders.
+### 3. Reactive behaviour Controls / lack of Proactive Measures
+### 4. Lack of Data Management, Data Quality, and Governing Process.
  
 
               Following are the data Quality process and concepts that should help you as a successful Data Quality Analyst, Data Quality Engineer and Developer to navigate the build journey avoiding the common potholes of Analytics Solutions. 
