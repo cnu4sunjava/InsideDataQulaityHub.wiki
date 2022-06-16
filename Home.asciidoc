@@ -1,9 +1,9 @@
 # Data Quality Rule Repository
 
-This Page provides the knowledge and process to implement a successful Data Quality Hub Solution in Data Warehousing landscape.
+This Page provides the knowledge and process to implement a successful "Custom Data Quality Hub" Solution in Data Warehousing landscape.
 
 ## Background
-According to the Gartner reports, close to 80 to 90 percent of newly initiated data projects might fail because of various reasons.I would like to share my experience on various reasons that why projects might fail and what measures we must take proactively so that it counters or stops false positive situations and led to great success of every small and large data project implementations in Data warehousing landscape of under Data Management and Governance umbrella in and Enterprise.
+According to the *Gartner* reports, close to 80 to 90 percent of newly initiated data projects might fail because of various reasons.I would like to share my experience on various reasons that why projects might fail and what measures we must take proactively so that it counters or stops false positive situations and led to great success of every small and large data project implementations in Data warehousing landscape of under Data Management and Governance umbrella in and Enterprise.
 
 # Reasons:
 
@@ -15,27 +15,49 @@ According to the Gartner reports, close to 80 to 90 percent of newly initiated d
 
 # Data Quality touch point:
 
-Following are the Data Quality process facts and concepts that should help you as a successful Data Quality Analyst, Data Quality Engineer and Developer in order to avoid common potholes in the analytical solutions and avoid all the above stated problems or reasons-  we must consider to implement one and only one powerful weapon -  which is none other than  <B>"Data Quality Hub" </B>, Ah what is this - are we reading old well known process of "Data Quality" or something else..? stick around and keep reading interesting things are on the way ahead- here we are discussing not just technical Data Quality process but it is more than what we followed the traditional implementation of Data Quality.
+Following are the Data Quality process facts and concepts that should help you as a successful Data Quality Analyst, Data Quality Engineer and Developer in order to avoid common potholes in the analytical solutions and avoid all the above stated problems or reasons-  we must consider to implement one and only one powerful weapon -  which is none other than  "Data Quality Hub" , Ah what is this - are we reading old well known process of "Data Quality" or something else..? stick around and keep reading interesting facts are on the way - here we are discussing not just technical Data Quality process but it is more than what we followed the traditional implementation of Data Quality.
 
 
 # Data Quality
-   In today's data world every one knows about what is Data Quality- in simple words it is just assessment and analysing the data or data sets. After analysis completes only few members understand that what are all weak and strongest points in the data and know how much data is usable for the right fit during the development of data pipelines for ingestion, transformation, and publishing the data to the down streams for the consumption.
+In today's data world every one knows about what is Data Quality- in simple words it is just assessment and analysing the data or data sets. After analysis completes only few members understand that what are all weak and strongest points in the data and know how much data is valid and usable for the right fit during the development of data pipelines for ingestion, transformation, and publishing the data to the down streams for the consumption. We might have had implemented many controls based on the lessons we learned during analysis and build phase, but what if those lessons flips over the period of time or in the production - I mean data weak points becomes strong and vice versa this only happens due to bad data and hence bad data slips the quality gates and enters into production causes missed opportunity and lost revenue. In some cases according to GDPR 2018 organisation end up paying hefty fines if organisation don't manage marketing data accurately- it is not limited to fines but impact on poor reputation both within the physical and digital world this happens if same person contacted multiple times due to duplicates in the data.
 
+*Data Quality Dimensions* or building blocks
+
+. *Data Consistency*: Violation of semantic rules defined over the dataset.
+. *Data Accuracy*: Data are accurate when data values stored in the database correspond to real-world values.
+. *Data Uniqueness*: A measure of unwanted duplication existing within or across systems for a particular field, record, or data set.
+. *Data Completeness*: The degree to which values are present in a data collection.
+. *Data Timeliness*: The extent to which age of the data is appropriated for the task at hand.
+
+Below Data Quality building blocks only helps studying and measuring quality of data technically and best suitable to implement the data on motion, and not data at rest-  This is why each and every single project in the organisation must implement the *Data Quality Hub* Solution 
 
 
 # Data Quality Hub
     
-    improving the quality of source data while ingesting   There are many definitions of data quality, in general, data quality is the analysis and assessment of data that how much the data is fit for purpose.
+*Data Quality Hub* in other words *DQ Hub* or *Enterprise Data Quality Hub* enables to help -  improving the quality of source data,enables business to manage data quality across the life cycle both within and out side of target platform. more importantly DQHub enables monitoring the quality of data proactively weather the quality of data is deteriorate or improving, helps detecting anomalies, gain visibility of data health to improve the trust and recommend for new data initiative to gain the opportunities.
 
 
-Many factors helps measuring data quality such as:
+# Data Quality hub Concepts
 
-Data Consistency: Violation of semantic rules defined over the dataset. [1].
-Data Accuracy: Data are accurate when data values stored in the database correspond to real-world values. [1]
-Data Uniqueness: A measure of unwanted duplication existing within or across systems for a particular field, record, or data set. [2]
-Data Completeness: The degree to which values are present in a data collection. [1]
-Data Timeliness: The extent to which age of the data is appropriated for the task at hand. [3]
-Other factors can be taken into consideration [4] such as Availability, Ease of Manipulation, Believability, and Currency.
+.  DQ Rules
+.  Rules-Engine
+.  DQHub Rule Library
+.  DQhub Rule Automaton
+.  DQhub Metrics Integration to Information portals
+.  DQ Report Monitoring
+
+
+DQ - Rules:
+      A DQ rule is nothing but a business rule or an English statement about how a data element must behaves in-order to effectively helps data owners in their day to day job, means a business person or a data owners would like to monitor the stats *how many of my customers are having valid phone numbers*  or may be they wanted to *get the success ratio of all of newly registered customers providing the correct address or not*.
+
+First thought on how to execute this rule..?  - It is simple SQL analytical query but how to implement if business switching from one system to another system to execute and monitor- this is the problem when we implement using any of the traditional transformation tools - because every time data pipeline logic will be changed if source tables changes. -  In this case DQHub avoids the source tables separates logic from source system and manages in the centralised repository in the form of libraries. - DQHub Engine executes the Rules / Business rules using *Rule Libraries* or  *Natural language processing*.
+
+
+
+
+
+
+
 
 
 
