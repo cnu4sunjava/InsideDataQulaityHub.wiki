@@ -12,13 +12,10 @@ According to the Gartner reports, close to 80 to 90 percent of newly initiated d
 3. Implementing Reactive behaviours / lack of Proactive Measures
 4. Lack of Data Management, Data Quality, and Governing Process.
 
-********************************************************************************************************************************************************* 
 
+# Data Quality touch point:
 
-Following are the Data Quality process and concepts that should help you as a successful Data Quality Analyst, Data Quality Engineer and Developers and avoiding the common potholes of analytical solutions. 
-
-
-## In order to avoid all the problems, we must consider to implement one and only one powerful weapon-  which is none other than  "Data Quality Hub"
+Following are the Data Quality process facts and concepts that should help you as a successful Data Quality Analyst, Data Quality Engineer and Developer in order to avoid common potholes in the analytical solutions and avoid all the above stated problems or reasons-  we must consider to implement one and only one powerful weapon -  which is none other than  "Data Quality Hub", Ah what is this - are we reading old well known process of "Data Quality" or something else..? stick around and keep reading interesting things are on the way ahead- here we are discussing not just technical Data Quality process but it is more than what we followed the traditional implementation of Data Quality.
 
 
 # Data Quality
