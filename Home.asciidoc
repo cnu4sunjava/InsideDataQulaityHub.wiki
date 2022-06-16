@@ -3,7 +3,7 @@
 This Page provides the knowledge and process to implement a successful Data Quality Hub Solution in Data Warehousing landscape.
 
 ## Background
-According to the Gartner reports, close to 80 to 90 percent of newly initiated data projects might fail because of various reasons.I would like to share my experience on various reasons that why projects might fail and what measures we must take proactively so that it counters to stop the failures and led to great success of every small to large data project implementations in Data warehousing landscape of under Data Management and Governance umbrella in and Enterprise.
+According to the Gartner reports, close to 80 to 90 percent of newly initiated data projects might fail because of various reasons.I would like to share my experience on various reasons that why projects might fail and what measures we must take proactively so that it counters or stops false positive situations and led to great success of every small and large data project implementations in Data warehousing landscape of under Data Management and Governance umbrella in and Enterprise.
 
 # Reasons:
 
@@ -13,7 +13,7 @@ According to the Gartner reports, close to 80 to 90 percent of newly initiated d
 4. Lack of Data Management, Data Quality, and Governing Process.
  
 
-##  Following are the data Quality process and concepts that should help you as a successful Data Quality Analyst, Data Quality Engineer and Developers and avoiding the common potholes of analytical solutions. 
+###Following are the data Quality process and concepts that should help you as a successful Data Quality Analyst, Data Quality Engineer and Developers and avoiding the common potholes of analytical solutions. 
 
 
 ## In order to avoid all the problems, we must consider to implement one and only one powerful weapon-  which is none other than  "Data Quality Hub"
