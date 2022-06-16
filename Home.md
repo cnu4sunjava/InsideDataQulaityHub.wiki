@@ -16,7 +16,7 @@ Background
               Following are the data Quality process and concepts that should help you as a successful Data Quality Analyst, Data Quality Engineer and Developer to navigate the build journey avoiding the common potholes of Analytics Solutions. 
 
 
-
+# In order to avoid all the problems, we must implement powerful Data Quality Hub Solution
 
 
 
