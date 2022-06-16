@@ -7,10 +7,10 @@ According to the Gartner reports, close to 80 to 90 percent of newly initiated d
 
 # Reasons:
 
-## 1. Dependency on 3rd party tools or Bad choice of tool sets.
-## 2. Lack of communication between IT and business stakeholders.
-## 3. Implementing Reactive behaviours / lack of Proactive Measures
-## 4. Lack of Data Management, Data Quality, and Governing Process.
+1. Dependency on 3rd party tools or Bad choice of tool sets.
+2. Lack of communication between IT and business stakeholders.
+3. Implementing Reactive behaviours / lack of Proactive Measures
+4. Lack of Data Management, Data Quality, and Governing Process.
  
 
 ##  Following are the data Quality process and concepts that should help you as a successful Data Quality Analyst, Data Quality Engineer and Developers and avoiding the common potholes of analytical solutions. 
