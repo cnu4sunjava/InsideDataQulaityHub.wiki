@@ -13,7 +13,7 @@ Background
 ### 4. Lack of Data Management, Data Quality, and Governing Process.
  
 
-###  Following are the data Quality process and concepts that should help you as a successful Data Quality Analyst, Data Quality Engineer and Developers and avoiding the common potholes of analytical solutions. 
+##  Following are the data Quality process and concepts that should help you as a successful Data Quality Analyst, Data Quality Engineer and Developers and avoiding the common potholes of analytical solutions. 
 
 
 ## In order to avoid all the problems, we must consider to implement one and only one powerful weapon-  which is none other than  "Data Quality Hub"
