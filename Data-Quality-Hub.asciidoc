@@ -59,13 +59,13 @@ Below Data Quality building blocks only helps studying and measuring quality of 
 . Schedule the DQHub Job
 
 
-$ Recommended Technology Stack
- Data Governance Tool  --> Informatica Axon/ Collibra ..etc
- Rule Repository       -->  Oracle , Teradata, Snow Flake ..etc
- Data Pipelines        --> Scala / Java, Spark, dbt, fivetran
- Rule Library  -->    Spark Controls
- Logging   -- > Apache Log 4j
- Scheduling Tools  --> BMC, ActiveBatch
- Reporting Tools  -- > looker, PowerBi..etc
+# Recommended Technology Stack
+.  Data Governance Tool  --> Informatica Axon/ Collibra ..etc
+.  Rule Repository       -->  Oracle , Teradata, Snow Flake ..etc
+.  Data Pipelines        --> Scala / Java, Spark, dbt, fivetran
+.  Rule Library  -->    Spark Controls
+.  Logging   -- > Apache Log 4j
+.  Scheduling Tools  --> BMC, ActiveBatch
+.  Reporting Tools  -- > looker, PowerBi..etc
 
 
