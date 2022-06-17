@@ -50,7 +50,22 @@ Below Data Quality building blocks only helps studying and measuring quality of 
 
 # Important Steps of the Data Quality Hub Process
 
-Defining Key Data Elements  or Business Terms , System name, Attribute as part of the DQ Rule Definition - This will be done by Data Owners/Custodians
-Defining Technical Rule specification / equivalent template of business definition
-Rules Execution
+. Defining Key Data Elements  or Business Terms , System name, Attribute as part of the DQ Rule Definition - This will be done by Data Owners/Custodians
+. Defining Technical Rule specification / equivalent template of business definition
+. Defining Rule Library
+. Rules Execution
+. Publish Rule results into Information Portals
+. Monitoring Report 
+. Schedule the DQHub Job
+
+
+$ Recommended Technology Stack
+ Data Governance Tool  --> Informatica Axon/ Collibra ..etc
+ Rule Repository       -->  Oracle , Teradata, Snow Flake ..etc
+ Data Pipelines        --> Scala / Java, Spark, dbt, fivetran
+ Rule Library  -->    Spark Controls
+ Logging   -- > Apache Log 4j
+ Scheduling Tools  --> BMC, ActiveBatch
+ Reporting Tools  -- > looker, PowerBi..etc
+
 
